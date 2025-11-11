@@ -45,3 +45,16 @@ Built with `animations` package and Material 3 design for fluid transitions and 
 
 ## 📁 Folder Structure
 
+lib/
+├─ main.dart # Entry point
+├─ models/
+│ └─ task.dart # Task model + Hive adapter
+├─ providers/
+│ └─ task_provider.dart # State management logic
+├─ services/
+│ └─ hive_service.dart # Local database setup
+├─ screens/
+│ ├─ home_screen.dart # Main app screen
+│ └─ add_edit_task_screen.dart # Add/Edit form
+└─ widgets/
+└─ task_tile.dart # Task card widget
